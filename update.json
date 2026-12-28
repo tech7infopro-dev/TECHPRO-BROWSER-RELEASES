@@ -1,1 +1,7 @@
-{"versionCode": 0, "versionName": "1798483002"}
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/tech7infopro-dev/TECHPRO-BROWSER-RELEASES/releases/download/vpn-v1.1.0/TECHPRO-VPN-v1.1.0.apk",
+  "sha256": "1cf991948708d767af7d0ef95c14f3847287129f730136b7a407b6aa60c84a38",
+  "notes": "• التحقق التلقائي واليدوي من التحديثات داخل التطبيق مع شريط تقدّم وتحقق SHA-256 (مثل متصفح TECHPRO).\n• اختيار خادم DNS (تلقائي، Cloudflare، Google، Quad9، AdGuard، OpenDNS، أو مخصّص) داخل الإعدادات مع تمريره داخل النفق.\n• خاصية تغيير IP تلقائياً أثناء الاتصال (كل دقيقة افتراضياً مع خيارات الفاصل الزمني)."
+}
