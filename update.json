@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/tech7infopro-dev/TECHPRO-BROWSER-RELEASES/releases/download/vpn-v1.1.0/TECHPRO-VPN-v1.1.0.apk",
-  "sha256": "1cf991948708d767af7d0ef95c14f3847287129f730136b7a407b6aa60c84a38",
-  "notes": "• التحقق التلقائي واليدوي من التحديثات داخل التطبيق مع شريط تقدّم وتحقق SHA-256 (مثل متصفح TECHPRO).\n• اختيار خادم DNS (تلقائي، Cloudflare، Google، Quad9، AdGuard، OpenDNS، أو مخصّص) داخل الإعدادات مع تمريره داخل النفق.\n• خاصية تغيير IP تلقائياً أثناء الاتصال (كل دقيقة افتراضياً مع خيارات الفاصل الزمني)."
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/tech7infopro-dev/TECHPRO-BROWSER-RELEASES/releases/download/vpn-v1.1.1/TECHPRO-VPN-v1.1.1.apk",
+  "sha256": "902b1576bfd7316c329935d07ec147e6842a7afb346ebf82aba19b307230151e",
+  "notes": "TECHPRO VPN v1.1.1 - Security Hardening and English Interface Release\n\n- Full English LTR interface: all screens, labels, buttons, and messages are now in English.\n- Encrypted UI bundle: the interface ships as AES-256-GCM encrypted assets/ui.bin, decrypted in memory using a key derived from the official signing certificate. Plaintext HTML is no longer included in the APK.\n- Integrity lock: bridge calls are locked and an English integrity notice is shown if signature or UI verification fails.\n- Keystore profile encryption: WireGuard profiles and private keys are encrypted with Android Keystore (AES-256-GCM) in private storage, with automatic migration from v1.1.0 storage after verified encrypted save.\n- Config limits: 64 KB maximum per .conf file and up to 150 custom profiles.\n- Hardened updater: update packages are verified on the temporary download for package name, versionCode, SHA-256, and matching signing certificate before installation.\n- WARP abuse guard: manual WARP key renewal has a short cooldown; automatic setup and connection are never rate-limited.\n- Tighter R8 obfuscation and a cleaner, minimal connection screen.\n\nNote: Private keys are protected by an Android Keystore key unique to this app installation. If you uninstall the app completely, that key is destroyed and custom .conf files must be re-imported. In-place updates from v1.1.0 preserve and migrate saved profiles automatically."
 }
