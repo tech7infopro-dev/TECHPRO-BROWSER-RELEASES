@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/tech7infopro-dev/TECHPRO-BROWSER-RELEASES/releases/download/vpn-v1.1.1/TECHPRO-VPN-v1.1.1.apk",
-  "sha256": "902b1576bfd7316c329935d07ec147e6842a7afb346ebf82aba19b307230151e",
-  "notes": "TECHPRO VPN v1.1.1 - English interface, encrypted UI, Keystore-protected profiles, verified updates."
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/tech7infopro-dev/TECHPRO-BROWSER-RELEASES/releases/download/vpn-v1.1.2/TECHPRO-VPN-v1.1.2.apk",
+  "sha256": "b844606c3ad70acca48add22633f3065404ebb2598fa8d3aada775a27d1c2419",
+  "notes": "TECHPRO VPN v1.1.2 - English interface, encrypted UI, Keystore-protected profiles, verified updates."
 }
