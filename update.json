@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/tech7infopro-dev/TECHPRO-BROWSER-RELEASES/releases/download/vpn-v1.1.3/TECHPRO-VPN-v1.1.3.apk",
-  "sha256": "2509d7948019301c47584c3cc80746b719b1f5c3ed72ce646d1d16e757ba5b71",
-  "notes": "TECHPRO VPN v1.1.3 - DNS leak fix, safer Kill Switch, optional boot-resume prompt, WebView hardening."
+  "versionCode": 6,
+  "versionName": "1.1.4",
+  "apkUrl": "https://github.com/tech7infopro-dev/TECHPRO-BROWSER-RELEASES/releases/download/vpn-v1.1.4/TECHPRO-VPN-v1.1.4.apk",
+  "sha256": "74021fcad194097c7ca526140375a53f4afd7b29fc37935d4687e902231aa493",
+  "notes": "TECHPRO VPN v1.1.4 - Manual IP change button + Exit IP check + Auto rotate hint. New: one-tap IP switching when connected, IP status at glance, honest single-server hint."
 }
